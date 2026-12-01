@@ -1,3 +1,30 @@
+# Laboratory Sample Management – Advanced Software Lab (FoPra)
+
+Collaborative software engineering project at Philipps University Marburg, in cooperation with the Institute of Virology (Immunomonitoring Laboratory).
+
+## Technical overview
+
+- Java 17, Spring Boot 3.2, Vaadin 24 and Maven
+- PostgreSQL, Spring Data JPA and Jakarta Persistence
+- Excel processing with Apache POI
+- Spring Security and OAuth2 client dependencies
+- Docker configuration and JUnit tests
+
+## My contributions
+
+- Study management forms and editing functionality
+- Study-related database queries
+- Web page classes
+- Uploading laboratory analysis results ([implementation commit](https://github.com/Bela4321/Probenmanagement_FoPra/commit/177d9385e111b0cb63f78cf3a61c9895d8fc08d6))
+
+This is a team project forked from [Bela4321/Probenmanagement_FoPra](https://github.com/Bela4321/Probenmanagement_FoPra). Original authorship and MIT license are retained.
+
+## Development notes
+
+The Maven application is located in `sample-management/`. Use Java 17 and a local PostgreSQL database with synthetic test data only. Database credentials must be provided through local environment variables, not committed to Git. See the original setup instructions below. Build and runtime have not been independently revalidated for this portfolio fork.
+
+## Original project documentation
+
 # Probenmanagement Software
 
 This repository contains the code and documentation for the project "Probenmanagement Software" as part of the Advanced Software Lab of the University of Marburg. The project aims to develop a comprehensive sample management system.
